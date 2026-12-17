@@ -18,7 +18,7 @@ concurrency:
 jobs:
   pre-build:
     name: Pre Build
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     steps:
       - name: Check out repo
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
@@ -50,7 +50,7 @@ jobs:
   build:
     name: Build
     needs: pre-build
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     steps:
       - name: Check out repo
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
@@ -78,7 +78,7 @@ jobs:
   post-build:
     name: Post Build
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     steps:
       - name: No post-build checks yet
         run: echo "No post-build checks for flue yet."

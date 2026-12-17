@@ -10,7 +10,7 @@ on:
 jobs:
   compile:
     name: Compiles
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       issues: write
     steps:

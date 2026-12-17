@@ -15,7 +15,7 @@ concurrency:
 jobs:
   add-models:
     name: Check for new AI models
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 20
     steps:
       - name: Check out repo
