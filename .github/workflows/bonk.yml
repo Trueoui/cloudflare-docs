@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   check-codeowner:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       contents: read
     outputs:
@@ -38,7 +38,7 @@ jobs:
       needs.check-codeowner.outputs.is-codeowner == 'true' &&
       github.event.sender.type != 'Bot' &&
       contains(github.event.comment.body, '/bonk')
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 30
     permissions:
       id-token: write

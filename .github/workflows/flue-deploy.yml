@@ -17,7 +17,7 @@ jobs:
   deploy:
     if: github.repository == 'cloudflare/cloudflare-docs' && (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/production')
     name: Deploy
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       contents: read
     steps:

@@ -31,7 +31,7 @@ jobs:
     # Skip bot-authored commits to avoid loops. (Defense in depth; the apply
     # step won't push if there's nothing to push, but skipping here saves CI.)
     if: github.actor != 'cloudflare-docs-bot[bot]'
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 15
     steps:
       - name: Checkout PR head

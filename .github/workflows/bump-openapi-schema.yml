@@ -23,7 +23,7 @@ concurrency:
 jobs:
   bump:
     name: Check for schema update
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 15
     steps:
       - name: Check out repo
